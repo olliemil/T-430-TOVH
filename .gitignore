@@ -1,0 +1,15 @@
+# Dependencies installed by Composer
+/vendor/
+/web/core/
+/web/libraries/
+/web/modules/contrib/
+/web/profiles/contrib/
+/web/themes/contrib/
+/drush/Commands/contrib/
+
+# Local Drupal settings and uploaded files
+/web/sites/default/settings.php
+/web/sites/default/settings.ddev.php
+/web/sites/default/settings.local.php
+/web/sites/default/services.yml
+/web/sites/default/files/
